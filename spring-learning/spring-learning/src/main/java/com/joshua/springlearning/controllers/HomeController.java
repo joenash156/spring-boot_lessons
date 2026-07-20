@@ -17,6 +17,6 @@ public class HomeController {
 
   @GetMapping("/")
   public String home() {
-    return this.homeService.getMessage();
+    return homeService.getMessage();
   }
 }
